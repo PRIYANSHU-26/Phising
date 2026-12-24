@@ -31,3 +31,5 @@ The email's sender, subject, rule findings and the first 4,000 characters of the
 ## Limitations
 
 This is a learning project. It can miss phishing emails or flag safe ones, so don't rely on it alone. Never click links or open attachments in a suspicious email.
+## License
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file.
